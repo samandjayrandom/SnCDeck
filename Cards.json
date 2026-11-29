@@ -2,11 +2,11 @@
 {
   “cards”: [
      {
-       “id”: 1,
-       “name”: “Sam Golbach 1”
-       “group”: “Sam”
-       “image”: "https://cdn.discordapp.com/attachments/1576495990654107771/1576508436403978411/aae45cd5c509606b61e06654eaf1a8a4.jpg?ex=6b0d2d65&is=6b0bdbe5&hm=90b379931a2eed482f663e2427d73683c987c9f44b0a305cebd697ca3d466f5e&"
-      },
+      "id": 1,
+      "name": "Sam Golbach 1"
+      "group": "Sam"
+      "image": "https://cdn.discordapp.com/attachments/1408714082311344158/1576676465066512464/aae45cd5c509606b61e06654eaf1a8a4.jpg?ex=6b0dc9e2&is=6b0c7862&hm=13a831220078b2b969dd35de2587150e519aea17d7b15c330f7b05f611a5307f&"
+       },
       {
         "id": 2,
         "name": "Sam Golbach 2"
